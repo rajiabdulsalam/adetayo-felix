@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adetayo Felix — Health Information Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <!-- PAGE LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-circle"></div>
+    <span class="loader-label">Loading<span class="blink-dots"></span></span>
+  </div>
+ 
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">AF</div>
+      <div class="logo-name">Adetayo <span>Felix</span></div>
+    </a>
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <div class="mob-nav" id="mobNav">
+    <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-sep"></div>
+    <a href="contact.html" class="mob-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a>
+  </div>
+ 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-decor">
+      <div class="decor-circle dc1"></div>
+      <div class="decor-circle dc2"></div>
+      <div class="decor-arc"></div>
+    </div>
+    <div class="hero-wrap">
+ 
+      <!-- Photo side -->
+      <div class="hero-photo-side fade-left">
+        <div class="photo-ring">
+          <!--
+            YOUR PHOTO HERE
+            Save as "felix-photo.jpg" in this folder.
+            Best size: 400 x 500px portrait.
+          -->
+          <img
+            src="./1055df2a-0fc3-4d93-bf28-cd357c822a66.jpg"
+            alt="Adetayo Felix"
+            class="main-photo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-ph">
+            <i class="fa-solid fa-camera"></i>
+            <span>Your Photo Here</span>
+            <code>felix-photo.jpg</code>
+          </div>
+          <div class="photo-float-top">
+            <i class="fa-solid fa-stethoscope"></i>
+            <span>HIM Student</span>
+          </div>
+          <div class="photo-float-bot">
+            <span class="gpa-big">3.8</span>
+            <span class="gpa-sub">GPA</span>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Text side -->
+      <div class="hero-text-side">
+        <p class="hero-eyebrow fade-up" style="animation-delay:0.1s">
+          <i class="fa-solid fa-graduation-cap"></i>
+          Health Information Management &nbsp;&bull;&nbsp; 200 Level
+        </p>
+        <h1 class="hero-h1 fade-up" style="animation-delay:0.22s">
+          Hi, I'm<br><em>Adetayo</em><br>Felix.
+        </h1>
+        <p class="hero-bio fade-up" style="animation-delay:0.36s">
+          I am a 200 level Health Information Management student who genuinely cares about the systems that hold healthcare together. Good health data is not just about records and codes — it is about real people getting the right care at the right time, and I am working every day to be part of the team that makes that happen.
+        </p>
+ 
+        <div class="id-band fade-up" style="animation-delay:0.48s">
+          <div class="id-item">
+            <i class="fa-solid fa-id-badge"></i>
+            <div>
+              <small>Matric Number</small>
+              <strong>25/0103</strong>
+            </div>
+          </div>
+          <div class="id-sep"></div>
+          <div class="id-item">
+            <i class="fa-solid fa-building-columns"></i>
+            <div>
+              <small>Faculty</small>
+              <strong>Health Sciences</strong>
+            </div>
+          </div>
+          <div class="id-sep"></div>
+          <div class="id-item">
+            <i class="fa-solid fa-layer-group"></i>
+            <div>
+              <small>Level</small>
+              <strong>200</strong>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="hero-ctas fade-up" style="animation-delay:0.6s">
+          <a href="about.html" class="btn-orange">
+            <i class="fa-solid fa-user-circle"></i> My Profile
+          </a>
+          <a href="contact.html" class="btn-outline-dark">
+            <i class="fa-solid fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+ 
+        <div class="hero-socials fade-up" style="animation-delay:0.74s">
+          <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" title="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" title="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+        </div>
+      </div>
+ 
+    </div>
+ 
+    <div class="scroll-cue">
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+ 
+  <!-- RUNNING TEXT BAND -->
+  <div class="run-band">
+    <div class="run-inner">
+      <span><i class="fa-solid fa-circle-small"></i> Medical Records</span>
+      <span><i class="fa-solid fa-circle-small"></i> ICD-11 Coding</span>
+      <span><i class="fa-solid fa-circle-small"></i> Health Informatics</span>
+      <span><i class="fa-solid fa-circle-small"></i> Biostatistics</span>
+      <span><i class="fa-solid fa-circle-small"></i> Patient Privacy</span>
+      <span><i class="fa-solid fa-circle-small"></i> Community Health</span>
+      <span><i class="fa-solid fa-circle-small"></i> EHR Systems</span>
+      <span><i class="fa-solid fa-circle-small"></i> Clinical Research</span>
+      <span><i class="fa-solid fa-circle-small"></i> Medical Records</span>
+      <span><i class="fa-solid fa-circle-small"></i> ICD-11 Coding</span>
+      <span><i class="fa-solid fa-circle-small"></i> Health Informatics</span>
+      <span><i class="fa-solid fa-circle-small"></i> Biostatistics</span>
+      <span><i class="fa-solid fa-circle-small"></i> Patient Privacy</span>
+      <span><i class="fa-solid fa-circle-small"></i> Community Health</span>
+      <span><i class="fa-solid fa-circle-small"></i> EHR Systems</span>
+      <span><i class="fa-solid fa-circle-small"></i> Clinical Research</span>
+    </div>
+  </div>
+ 
+  <!-- NUMBERS -->
+  <section class="numbers-section">
+    <div class="wrap">
+      <div class="num-box scroll-in">
+        <div class="num-icon"><i class="fa-solid fa-star"></i></div>
+        <div class="num-val" data-count="38" data-dec="true">0</div>
+        <p>Current GPA</p>
+      </div>
+      <div class="num-box scroll-in" style="transition-delay:.1s">
+        <div class="num-icon"><i class="fa-solid fa-certificate"></i></div>
+        <div class="num-val" data-count="4">0</div>
+        <p>Certifications</p>
+      </div>
+      <div class="num-box scroll-in" style="transition-delay:.2s">
+        <div class="num-icon"><i class="fa-solid fa-hospital-user"></i></div>
+        <div class="num-val" data-count="2">0</div>
+        <p>Clinical Attachments</p>
+      </div>
+      <div class="num-box scroll-in" style="transition-delay:.3s">
+        <div class="num-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+        <div class="num-val" data-count="5">0</div>
+        <p>Volunteer Months</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ABOUT SNIPPET -->
+  <section class="about-snip">
+    <div class="wrap snip-grid">
+      <div class="snip-left scroll-in">
+        <p class="sec-label"><i class="fa-solid fa-user-graduate"></i> A Bit About Me</p>
+        <h2 class="sec-h2">Someone who chose<br><em>this path on purpose.</em></h2>
+        <p>My name is Adetayo Felix and I will be honest with you — I did not pick Health Information Management because it sounded impressive. I picked it because after spending time around clinics and hospitals growing up, I kept noticing the same problem: important patient information was always somewhere it should not be, or missing when it mattered most.</p>
+        <p>That gap bothered me, and I decided to do something about it. Two years in, I am more convinced than ever that getting health data right is one of the most important things we can do for healthcare in Nigeria.</p>
+        <a href="about.html" class="text-arrow">
+          <span>Read more about me</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="snip-right scroll-in" style="transition-delay:.15s">
+        <div class="area-tiles">
+          <div class="area-tile">
+            <div class="tile-ico"><i class="fa-solid fa-database"></i></div>
+            <h4>Health Data Systems</h4>
+            <p>How records are structured, stored and put to use in real clinical environments.</p>
+          </div>
+          <div class="area-tile">
+            <div class="tile-ico"><i class="fa-solid fa-code-branch"></i></div>
+            <h4>Medical Coding</h4>
+            <p>Building accuracy in ICD-11 classification across diverse clinical specialties.</p>
+          </div>
+          <div class="area-tile">
+            <div class="tile-ico"><i class="fa-solid fa-shield-halved"></i></div>
+            <h4>Privacy and Ethics</h4>
+            <p>The legal and ethical frameworks that protect every patient's right to confidentiality.</p>
+          </div>
+          <div class="area-tile">
+            <div class="tile-ico"><i class="fa-solid fa-chart-pie"></i></div>
+            <h4>Health Statistics</h4>
+            <p>Using data patterns to support research and public health decision-making.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SKILLS -->
+  <section class="skills-sec">
+    <div class="wrap">
+      <p class="sec-label scroll-in"><i class="fa-solid fa-layer-group"></i> Skills</p>
+      <h2 class="sec-h2 scroll-in">What Felix Brings to the Table</h2>
+      <div class="skill-rows">
+        <div class="sk-row scroll-in">
+          <div class="sk-meta"><i class="fa-solid fa-file-medical"></i> Medical Records Management</div>
+          <div class="sk-track"><div class="sk-fill" data-w="88"><span>88%</span></div></div>
+        </div>
+        <div class="sk-row scroll-in" style="transition-delay:.08s">
+          <div class="sk-meta"><i class="fa-solid fa-code-branch"></i> ICD-11 Medical Coding</div>
+          <div class="sk-track"><div class="sk-fill" data-w="80"><span>80%</span></div></div>
+        </div>
+        <div class="sk-row scroll-in" style="transition-delay:.16s">
+          <div class="sk-meta"><i class="fa-solid fa-laptop-medical"></i> EHR Systems and Informatics</div>
+          <div class="sk-track"><div class="sk-fill" data-w="76"><span>76%</span></div></div>
+        </div>
+        <div class="sk-row scroll-in" style="transition-delay:.24s">
+          <div class="sk-meta"><i class="fa-solid fa-chart-simple"></i> Biostatistics and Research</div>
+          <div class="sk-track"><div class="sk-fill" data-w="72"><span>72%</span></div></div>
+        </div>
+        <div class="sk-row scroll-in" style="transition-delay:.32s">
+          <div class="sk-meta"><i class="fa-solid fa-shield-halved"></i> Data Privacy and NDPR</div>
+          <div class="sk-track"><div class="sk-fill" data-w="70"><span>70%</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PROJECTS -->
+  <section class="projects-sec">
+    <div class="wrap">
+      <p class="sec-label scroll-in"><i class="fa-solid fa-folder-open"></i> Projects</p>
+      <h2 class="sec-h2 scroll-in">Work He Is Proud Of</h2>
+      <div class="proj-grid">
+ 
+        <div class="proj-card scroll-in">
+          <!--
+            SCREENSHOT: Save as "project1.jpg" (600x380px recommended)
+          -->
+          <div class="proj-img-wrap">
+            <img src="project1.jpg" alt="EHR Digitisation"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project1.jpg</span></div>
+            <div class="proj-tag-ico"><i class="fa-solid fa-file-medical-alt"></i></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-chips"><span>EHR</span><span>Research</span><span>Analysis</span></div>
+            <h3>Health Records Digitisation Study</h3>
+            <p>Felix looked closely at how a local hospital was managing patient records and wrote a detailed report on the gaps he found. The recommendations focused on what would actually work, not just what looked good on paper.</p>
+            <a href="#" class="proj-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Report</a>
+          </div>
+        </div>
+ 
+        <div class="proj-card scroll-in" style="transition-delay:.12s">
+          <div class="proj-img-wrap">
+            <img src="project2.jpg" alt="ICD-11 Portfolio"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project2.jpg</span></div>
+            <div class="proj-tag-ico"><i class="fa-solid fa-code-branch"></i></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-chips"><span>ICD-11</span><span>Clinical</span></div>
+            <h3>ICD-11 Case Coding Portfolio</h3>
+            <p>A carefully put-together collection of over 50 coded clinical cases across medicine, obstetrics and surgery. Every case was coded independently before faculty review.</p>
+            <a href="#" class="proj-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Portfolio</a>
+          </div>
+        </div>
+ 
+        <div class="proj-card scroll-in" style="transition-delay:.24s">
+          <div class="proj-img-wrap">
+            <img src="project3.jpg" alt="Community Survey"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project3.jpg</span></div>
+            <div class="proj-tag-ico"><i class="fa-solid fa-heart-pulse"></i></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-chips"><span>Public Health</span><span>Survey</span></div>
+            <h3>Community Health Access Report</h3>
+            <p>He surveyed over 120 households to understand how people in his community access healthcare and what gets in the way. The compiled report was submitted to the faculty.</p>
+            <a href="#" class="proj-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i> Read Report</a>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CTA -->
+  <section class="cta-sec">
+    <div class="cta-body scroll-in">
+      <p class="sec-label light-lbl"><i class="fa-solid fa-handshake-simple"></i> Open to Opportunities</p>
+      <h2>Internships. Research.<br>Clinical Attachments.</h2>
+      <p>If you are looking for an HIM student who shows up, follows through and takes the work seriously, Felix would love to hear from you.</p>
+      <a href="contact.html" class="btn-cream-lg">
+        <i class="fa-solid fa-paper-plane"></i> Start a Conversation
+      </a>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <div class="logo-mark sm">AF</div>
+        <span>Adetayo Felix</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp; Health Information Management &nbsp; Matric No. 25/0103</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+  <script src="anim.js"></script>
+</body>
+</html>

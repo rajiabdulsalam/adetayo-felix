@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Adetayo Felix</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <div class="loader" id="loader">
+    <div class="loader-circle"></div>
+    <span class="loader-label">Loading<span class="blink-dots"></span></span>
+  </div>
+ 
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">AF</div>
+      <div class="logo-name">Adetayo <span>Felix</span></div>
+    </a>
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html" class="nav-link active"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-pill active-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <div class="mob-nav" id="mobNav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-sep"></div>
+    <a href="contact.html" class="mob-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a>
+  </div>
+ 
+  <!-- CONTACT HERO -->
+  <section class="con-hero">
+    <div class="con-hero-deco">
+      <div class="decor-circle dc1"></div>
+      <div class="decor-circle dc2"></div>
+    </div>
+    <div class="wrap fade-up">
+      <p class="sec-label light-lbl"><i class="fa-solid fa-paper-plane"></i> Say Hello</p>
+      <h1 class="con-h1">Let's have a<br><em>proper chat.</em></h1>
+      <p class="con-sub">Felix is genuinely open to internship offers, research collaborations, clinical attachment opportunities or just a good conversation about health data. He usually responds within 24 hours.</p>
+    </div>
+  </section>
+ 
+  <!-- CONTACT BODY -->
+  <section class="con-body">
+    <div class="wrap con-layout">
+ 
+      <!-- FORM SIDE -->
+      <div class="form-side scroll-in">
+        <div class="form-box">
+          <h3><i class="fa-solid fa-pen-nib"></i> Send Felix a Message</h3>
+ 
+          <div id="formArea">
+            <div class="f2col">
+              <div class="fg">
+                <label><i class="fa-solid fa-user"></i> First Name</label>
+                <input type="text" placeholder="e.g. Chukwuemeka"/>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-user"></i> Last Name</label>
+                <input type="text" placeholder="e.g. Obi"/>
+              </div>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-envelope"></i> Email Address</label>
+              <input type="email" placeholder="your@email.com"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-phone"></i> Phone (optional)</label>
+              <input type="tel" placeholder="+234 xxx xxx xxxx"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-briefcase-medical"></i> What Is This About?</label>
+              <select>
+                <option value="">Choose a topic...</option>
+                <option>Internship Offer</option>
+                <option>Research Collaboration</option>
+                <option>Clinical Attachment</option>
+                <option>Academic Partnership</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-comment-dots"></i> Your Message</label>
+              <textarea placeholder="Tell Felix about the opportunity or question you have in mind..."></textarea>
+            </div>
+            <button class="submit-btn" onclick="sendMessage()">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </div>
+ 
+          <div class="sent-state" id="sentBox">
+            <div class="sent-ico"><i class="fa-solid fa-circle-check"></i></div>
+            <h4>Message Received!</h4>
+            <p>Felix will get back to you within 24 hours. Thank you for reaching out.</p>
+            <button class="btn-outline-org" style="margin-top:22px" onclick="resetForm()">
+              <i class="fa-solid fa-rotate-left"></i> Send Another
+            </button>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- INFO SIDE -->
+      <div class="info-side">
+ 
+        <div class="info-box scroll-in">
+          <h3><i class="fa-solid fa-address-card"></i> Contact Details</h3>
+          <div class="info-row">
+            <div class="info-ico"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="info-lbl">Email</p>
+              <p class="info-val">felix.adetayo@student.edu</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-ico"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <p class="info-lbl">Phone</p>
+              <p class="info-val">+234 809 345 6789</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-ico"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="info-lbl">Location</p>
+              <p class="info-val">Ondo State, Nigeria</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-ico"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <p class="info-lbl">Response Time</p>
+              <p class="info-val">Within 24 hours</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="info-box scroll-in" style="transition-delay:.1s">
+          <h3><i class="fa-solid fa-share-nodes"></i> Find Him Online</h3>
+          <div class="soc-list">
+            <a href="#" class="soc-row">
+              <div class="soc-ico linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <p class="info-lbl">LinkedIn</p>
+                <p class="info-val">Adetayo Felix</p>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext-i"></i>
+            </a>
+            <a href="#" class="soc-row">
+              <div class="soc-ico twitter"><i class="fa-brands fa-x-twitter"></i></div>
+              <div>
+                <p class="info-lbl">Twitter / X</p>
+                <p class="info-val">@felix_him_student</p>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext-i"></i>
+            </a>
+            <a href="#" class="soc-row">
+              <div class="soc-ico rg"><i class="fa-brands fa-researchgate"></i></div>
+              <div>
+                <p class="info-lbl">ResearchGate</p>
+                <p class="info-val">Adetayo Felix</p>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext-i"></i>
+            </a>
+          </div>
+        </div>
+ 
+        <div class="avail-box scroll-in" style="transition-delay:.2s">
+          <div class="avail-row">
+            <div class="avail-dot"></div>
+            <span>Currently Available</span>
+          </div>
+          <p>Felix is actively looking for <strong>clinical attachments</strong>, <strong>health data internships</strong> and <strong>research volunteer roles</strong> starting <strong>July 2025</strong>.</p>
+          <a href="#" class="btn-orange sm-btn"><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+ 
+        <div class="hours-box scroll-in" style="transition-delay:.3s">
+          <h4><i class="fa-solid fa-clock"></i> Office Hours</h4>
+          <div class="hr-row"><span>Monday to Friday</span><span>8am to 6pm</span></div>
+          <div class="hr-row"><span>Saturday</span><span>9am to 2pm</span></div>
+          <div class="hr-row"><span>Response time</span><span class="orange-text">Within 24h</span></div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <div class="logo-mark sm">AF</div>
+        <span>Adetayo Felix</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp; Health Information Management &nbsp; Matric No. 25/0103</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+  <script src="anim.js"></script>
+  <script>
+    function sendMessage() {
+      document.getElementById('formArea').style.display = 'none';
+      document.getElementById('sentBox').style.display = 'flex';
+    }
+    function resetForm() {
+      document.getElementById('formArea').style.display = 'block';
+      document.getElementById('sentBox').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

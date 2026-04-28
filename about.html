@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Adetayo Felix</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <div class="loader" id="loader">
+    <div class="loader-circle"></div>
+    <span class="loader-label">Loading<span class="blink-dots"></span></span>
+  </div>
+ 
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">AF</div>
+      <div class="logo-name">Adetayo <span>Felix</span></div>
+    </a>
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html" class="nav-link active"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <div class="mob-nav" id="mobNav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html" class="active"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-sep"></div>
+    <a href="contact.html" class="mob-pill"><i class="fa-solid fa-circle-arrow-right"></i> Reach Out</a>
+  </div>
+ 
+  <!-- PAGE HERO -->
+  <section class="pg-hero">
+    <div class="pg-hero-bg">
+      <div class="decor-circle dc1"></div>
+      <div class="decor-circle dc2"></div>
+    </div>
+    <div class="pg-hero-inner wrap">
+      <div class="pg-hero-text fade-up">
+        <p class="sec-label light-lbl"><i class="fa-solid fa-user-graduate"></i> About Felix</p>
+        <h1>The person<br>behind the <em>profile.</em></h1>
+        <p>Felix is not just a student with good grades. He is someone who chose Health Information Management deliberately and has been building towards something real ever since.</p>
+      </div>
+      <div class="pg-hero-photo fade-right">
+        <!--
+          YOUR PHOTO: Save as "felix-photo.jpg"
+        -->
+        <img src="./e8da990a-0e73-4335-9106-72a4c6054ec6.jpg" alt="Adetayo Felix"
+          class="pg-photo"
+          onerror="this.style.display:'none';this.nextElementSibling.style.display='flex';"/>
+        <div class="pg-photo-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>felix-photo.jpg</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- IDENTITY STRIP -->
+  <div class="id-strip scroll-in">
+    <div class="id-strip-inner wrap">
+      <div class="s-chip"><i class="fa-solid fa-id-badge"></i> Matric No: 25/0103</div>
+      <div class="s-chip"><i class="fa-solid fa-building-columns"></i> Faculty of Health Sciences</div>
+      <div class="s-chip"><i class="fa-solid fa-book-medical"></i> Health Information Management</div>
+      <div class="s-chip"><i class="fa-solid fa-layer-group"></i> 200 Level</div>
+      <div class="s-chip"><i class="fa-solid fa-calendar"></i> 2024/2025</div>
+      <div class="s-chip accent-chip"><i class="fa-solid fa-star"></i> GPA: 3.8 / 4.0</div>
+    </div>
+  </div>
+ 
+  <!-- MAIN ABOUT -->
+  <section class="about-sec">
+    <div class="wrap about-layout">
+ 
+      <!-- LEFT -->
+      <div class="ab-left">
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-feather-pointed"></i> Felix's Story</h3>
+          <p>My name is Adetayo Felix and I want to tell you something honest: the reason I am studying Health Information Management is not because someone told me to. It is because I watched the healthcare system around me struggle with something that should not be hard — keeping track of patients.</p>
+          <p>I grew up in a community where going to the hospital felt like starting from zero every single time. Your history would be lost. Your test results would be somewhere no one could find. A doctor you had never met would be making decisions without the full picture. That frustrated me deeply and eventually, it motivated me.</p>
+          <p>I am two years into this degree and I have never once questioned whether it was the right choice. I want to help build health systems in Nigeria that actually remember who their patients are, protect their information and use it to give them better care.</p>
+        </div>
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+          <div class="edu-line">
+            <div class="edu-node">
+              <div class="edu-dot"></div>
+              <div class="edu-detail">
+                <span class="edu-yr"><i class="fa-regular fa-clock"></i> 2023 to Present</span>
+                <h4>B.Sc. Health Information Management</h4>
+                <p>Faculty of Health Sciences &nbsp;&bull;&nbsp; Matric No. 25/0103</p>
+                <div class="edu-badge"><i class="fa-solid fa-star"></i> GPA: 3.8 / 4.0 &nbsp;&bull;&nbsp; 200 Level</div>
+              </div>
+            </div>
+            <div class="edu-node">
+              <div class="edu-dot"></div>
+              <div class="edu-detail">
+                <span class="edu-yr"><i class="fa-regular fa-clock"></i> 2020 to 2023</span>
+                <h4>WAEC / SSCE</h4>
+                <p>Comprehensive High School, Ondo State</p>
+                <div class="edu-badge"><i class="fa-solid fa-check"></i> 7 A's &nbsp;&bull;&nbsp; 1 B</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-trophy"></i> Awards and Achievements</h3>
+          <div class="ach-stack">
+            <div class="ach-entry">
+              <div class="ach-num">01</div>
+              <div>
+                <h4>Best 100 Level Student</h4>
+                <p>Faculty of Health Sciences &nbsp;&bull;&nbsp; Session 2023/2024</p>
+              </div>
+            </div>
+            <div class="ach-entry">
+              <div class="ach-num">02</div>
+              <div>
+                <h4>Dean's List — Two Consecutive Semesters</h4>
+                <p>Academic Excellence Recognition</p>
+              </div>
+            </div>
+            <div class="ach-entry">
+              <div class="ach-num">03</div>
+              <div>
+                <h4>WHO Open Health Data Certificate</h4>
+                <p>World Health Organization &nbsp;&bull;&nbsp; Online &nbsp;&bull;&nbsp; 2024</p>
+              </div>
+            </div>
+            <div class="ach-entry">
+              <div class="ach-num">04</div>
+              <div>
+                <h4>Red Cross Campus First Aid Volunteer</h4>
+                <p>Health Outreach and Emergency Response &nbsp;&bull;&nbsp; 2024</p>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+ 
+      <!-- RIGHT -->
+      <div class="ab-right">
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-chart-bar"></i> Technical Skills</h3>
+          <div class="about-skills">
+            <div class="ask">
+              <div class="ask-top"><span><i class="fa-solid fa-file-medical-alt"></i> Medical Records Management</span><span>88%</span></div>
+              <div class="ask-track"><div class="ask-fill" data-w="88"></div></div>
+            </div>
+            <div class="ask">
+              <div class="ask-top"><span><i class="fa-solid fa-code-branch"></i> ICD-11 Medical Coding</span><span>80%</span></div>
+              <div class="ask-track"><div class="ask-fill" data-w="80"></div></div>
+            </div>
+            <div class="ask">
+              <div class="ask-top"><span><i class="fa-solid fa-laptop-medical"></i> EHR Systems and Informatics</span><span>76%</span></div>
+              <div class="ask-track"><div class="ask-fill" data-w="76"></div></div>
+            </div>
+            <div class="ask">
+              <div class="ask-top"><span><i class="fa-solid fa-chart-pie"></i> Biostatistics and Research</span><span>72%</span></div>
+              <div class="ask-track"><div class="ask-fill" data-w="72"></div></div>
+            </div>
+            <div class="ask">
+              <div class="ask-top"><span><i class="fa-solid fa-shield-halved"></i> Patient Privacy and NDPR</span><span>70%</span></div>
+              <div class="ask-track"><div class="ask-fill" data-w="70"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-book-open-reader"></i> Courses He Is Taking Now</h3>
+          <div class="courses-wrap">
+            <div class="c-chip"><i class="fa-solid fa-hospital"></i> Hospital Administration</div>
+            <div class="c-chip"><i class="fa-solid fa-stethoscope"></i> Anatomy and Physiology</div>
+            <div class="c-chip"><i class="fa-solid fa-file-waveform"></i> Medical Terminology</div>
+            <div class="c-chip"><i class="fa-solid fa-chart-simple"></i> Biostatistics I</div>
+            <div class="c-chip"><i class="fa-solid fa-laptop-medical"></i> Health Informatics I</div>
+            <div class="c-chip"><i class="fa-solid fa-scale-balanced"></i> Health Law and Ethics</div>
+            <div class="c-chip"><i class="fa-solid fa-code-branch"></i> Disease Classification</div>
+            <div class="c-chip"><i class="fa-solid fa-people-group"></i> Community Health</div>
+          </div>
+        </div>
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-language"></i> Languages</h3>
+          <div class="lang-rows">
+            <div class="lang-r">
+              <span><i class="fa-solid fa-circle-check"></i> English</span>
+              <span class="lang-badge fluent">Fluent</span>
+            </div>
+            <div class="lang-r">
+              <span><i class="fa-solid fa-circle-check"></i> Yoruba</span>
+              <span class="lang-badge native">Native</span>
+            </div>
+            <div class="lang-r">
+              <span><i class="fa-solid fa-circle-check"></i> Hausa</span>
+              <span class="lang-badge basic">Basic</span>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="ab-card scroll-in">
+          <h3><i class="fa-solid fa-heart"></i> Interests</h3>
+          <div class="int-wrap">
+            <span class="int-chip"><i class="fa-solid fa-laptop-medical"></i> Digital Health</span>
+            <span class="int-chip"><i class="fa-solid fa-earth-africa"></i> Global Health</span>
+            <span class="int-chip"><i class="fa-solid fa-pen-nib"></i> Academic Writing</span>
+            <span class="int-chip"><i class="fa-solid fa-brain"></i> AI in Healthcare</span>
+            <span class="int-chip"><i class="fa-solid fa-futbol"></i> Football</span>
+            <span class="int-chip"><i class="fa-solid fa-book-open"></i> Reading</span>
+            <span class="int-chip"><i class="fa-solid fa-music"></i> Music</span>
+            <span class="int-chip"><i class="fa-solid fa-camera"></i> Photography</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <div class="logo-mark sm">AF</div>
+        <span>Adetayo Felix</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp; Health Information Management &nbsp; Matric No. 25/0103</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+  <script src="anim.js"></script>
+</body>
+</html>
